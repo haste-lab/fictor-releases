@@ -9,11 +9,12 @@ examples you already know. The alpha licence requires generated-code review
 before reliance or deployment; do that yourself if you can, or obtain
 appropriate help.
 
-## Supported path
+## Published and verified path
 
-- Linux amd64 and arm64 can build, preview, and apply candidates.
-- macOS and Windows builds can generate and inspect candidates, but applying
-  them is refused in this alpha.
+- Linux x86-64 is the only build distributed in this release. Its shipped
+  binary and end-to-end delivery path were exercised on Linux x86-64.
+- Linux ARM64, macOS, and Windows builds are withheld because they have not
+  been run on their target systems.
 - Local Ollama is the default. OpenAI and Anthropic are optional and require
   explicit consent before every cloud operation.
 
@@ -33,11 +34,11 @@ terms, actual data flows, limits, and reporting instructions.
 
 ## Verify the download
 
-Download `SHA256SUMS` and the archive for your platform from this release. The
-checksum file lists all platforms, so select the matching line. For Linux amd64:
+Download `SHA256SUMS` and
+`fictor_v0.1.0-alpha.3_linux_amd64.tar.gz` from this release, then run:
 
 ```sh
-grep 'fictor_v0.1.0-alpha.3_linux_amd64.tar.gz$' SHA256SUMS | sha256sum -c -
+sha256sum -c SHA256SUMS
 ```
 
 Release source identity: private Fictor source commit
