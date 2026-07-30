@@ -5,12 +5,11 @@ Fictor's product source is proprietary and is not hosted here.
 
 Official product information and installation guidance: <https://fictor.dev/>
 
-Each GitHub Release contains platform archives and a `SHA256SUMS` file. That file
-lists every platform archive. Download it and the archive for your platform,
-then select the matching line. For example, on Linux amd64:
+This alpha publishes one executed and verified archive for Linux x86-64, plus
+a `SHA256SUMS` file. Download both files, then verify the archive:
 
 ```sh
-grep 'fictor_v0.1.0-alpha.3_linux_amd64.tar.gz$' SHA256SUMS | sha256sum -c -
+sha256sum -c SHA256SUMS
 ```
 
 The release archive includes the Fictor Alpha Evaluation Licence, privacy and
