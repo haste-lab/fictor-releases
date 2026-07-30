@@ -41,4 +41,4 @@ grep 'fictor_v0.1.0-alpha.3_linux_amd64.tar.gz$' SHA256SUMS | sha256sum -c -
 ```
 
 Release source identity: private Fictor source commit
-`c720bee3bb20eba0867a1d83cd661a44a99e7930`.
+`7f31ab241df700e1c499db5b6a3da50bc099ddf9`.
